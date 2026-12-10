@@ -1,19 +1,21 @@
 # Visualizing fire scars through false color imagery 
 ## Eaton and Palisades Fires of January 2025
 
-![[AP Photo/John Locher](https://www.carriermanagement.com/news/2025/01/24/270837.htm)](https://www.carriermanagement.com/assets/3-Moratoriums.jpg)
+![Burining hills during the Palisades Fire, forcing many to evacuate - Kyle Grillot, via The New York Times](https://static01.nyt.com/images/2025/01/31/multimedia/31nat-lafire-containment-tkwh/31nat-lafire-containment-tkwh-jumbo.jpg?quality=75&auto=avif)
+
 
 
 ## Purpose
+
 This creates false color imagery to visualize the fire scars of the Eaton and Palisades Fires in Los Angeles County that occurred in January 2025. This workflow involves integrating raster and vector data. Landsat 8 satellite imagery provides the spectral bands needed to best visualize the fire scars on the landscape, while the fire perimeter shapefiles show the spatial extent of the fires. When mapped together, the data reveal that the areas within the fire perimerters are now vastly distinct from areas that were unaffected by the fires. 
 
 
 ## Repository structure
 The repository is structured as follows:
 ```
-eds220-hwk4
+eaton-palisades-fires-analysis
 │--  README.md
-│--  hwk4-task2-false-color-GONZALEZ.ipynb
+│--  fires-false-color-land-classification.ipynb
 │--  .gitignore
 ```
 
